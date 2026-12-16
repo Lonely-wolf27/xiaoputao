@@ -1,6 +1,6 @@
 # 🍇 小葡萄 · 智能设备管理系统
 
-![小葡萄](screenshots/banner.png)
+<p align="center"><img src="screenshots/banner.jpg" width="560" alt="小葡萄"></p>
 
 > **面向融媒体中心、学校、企业、实验室的一站式设备预约 / 借用 / 归还 / 审批管理平台**
 > 微信小程序，扫码即用，无需下载 App。
