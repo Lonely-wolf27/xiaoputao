@@ -11,13 +11,13 @@
 
 ## 📱 产品截图
 
-| 首页 | 设备列表 |
+<p align="center">| 首页 | 设备列表 |
 |---|---|
-| <p align="center"><img src="screenshots/01-设备借用.png" width="260" alt="首页"> | <img src="screenshots/02-设备管理.png" width="260" alt="设备列表"> |
+| <img src="screenshots/01-设备借用.png" width="260" alt="首页"> | <img src="screenshots/02-设备管理.png" width="260" alt="设备列表"> |
 
-| 预约详情 | 审批流程 |
+<p align="center">| 预约详情 | 审批流程 |
 |---|---|
-| <p align="center"><img src="screenshots/03-预约设备.png" width="260" alt="预约详情"> | <img src="screenshots/04-审批中心.png" width="260" alt="审批流程"> |
+| <img src="screenshots/03-预约设备.png" width="260" alt="预约详情"> | <img src="screenshots/04-审批中心.png" width="260" alt="审批流程"> |
 
 ---
 
