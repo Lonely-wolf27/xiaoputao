@@ -11,12 +11,13 @@
 
 ## 📱 产品截图
 
-![首页](screenshots/01-首页.png)
-![设备列表](screenshots/02-设备列表.png)
-![预约详情](screenshots/03-预约详情.png)
-![审批流程](screenshots/04-审批流程.png)
+| 首页 | 设备列表 |
+|---|---|
+| <img src="screenshots/01-首页.png" width="260" alt="首页"> | <img src="screenshots/02-设备列表.png" width="260" alt="设备列表"> |
 
-> 截图占位符，上传真实截图后会自动显示。
+| 预约详情 | 审批流程 |
+|---|---|
+| <img src="screenshots/03-预约详情.png" width="260" alt="预约详情"> | <img src="screenshots/04-审批流程.png" width="260" alt="审批流程"> |
 
 ---
 
