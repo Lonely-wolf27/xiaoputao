@@ -1,6 +1,6 @@
 # 🍇 小葡萄 · 智能设备管理系统
 
-<p align="center"><img src="screenshots/banner-640.jpg" width="250" alt="小葡萄"></p>
+<p align="center"><img src="screenshots/banner-640.png" width="250" alt="小葡萄"></p>
 
 > **面向媒体中心、学校、企业、实验室的一站式设备预约 / 借用 / 归还 / 审批管理平台**
 > 微信小程序，扫码即用，无需下载 App。
@@ -13,11 +13,11 @@
 
 | 首页 | 设备列表 |
 |---|---|
-| <img src="screenshots/01-首页.png" width="260" alt="首页"> | <img src="screenshots/02-设备列表.png" width="260" alt="设备列表"> |
+| <img src="screenshots/01-设备借用.png" width="260" alt="首页"> | <img src="screenshots/02-设备管理.png" width="260" alt="设备列表"> |
 
 | 预约详情 | 审批流程 |
 |---|---|
-| <img src="screenshots/03-预约详情.png" width="260" alt="预约详情"> | <img src="screenshots/04-审批流程.png" width="260" alt="审批流程"> |
+| <img src="screenshots/03-预约设备.png" width="260" alt="预约详情"> | <img src="screenshots/04-审批中心.png" width="260" alt="审批流程"> |
 
 ---
 
@@ -28,7 +28,7 @@
 3. 创建组织或用邀请码加入组织
 4. 开始预约设备
 
-<p align="center"><img src="screenshots/miniprogram-qr.png" width="240" alt="小程序码"></p>
+<p align="center"><img src="screenshots/miniprogram-qr.jpg" width="240" alt="小程序码"></p>
 
 ---
 
