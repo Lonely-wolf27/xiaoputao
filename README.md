@@ -9,16 +9,28 @@
 
 ---
 
-## 📱 产品截图
+<h2 align="center">📱 产品截图</h2>
 
-<p align="center">| 首页 | 设备列表 |
-|---|---|
-| <img src="screenshots/01-设备借用.png" width="260" alt="首页"> | <img src="screenshots/02-设备管理.png" width="260" alt="设备列表"> |
-
-<p align="center">| 预约详情 | 审批流程 |
-|---|---|
-| <img src="screenshots/03-预约设备.png" width="260" alt="预约详情"> | <img src="screenshots/04-审批中心.png" width="260" alt="审批流程"> |
-
+<div align="center">
+  <table align="center">
+    <tr>
+      <td align="center"><strong>首页</strong></td>
+      <td align="center"><strong>设备列表</strong></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="screenshots/01-设备借用.png" width="260" alt="首页"></td>
+      <td align="center"><img src="screenshots/02-设备管理.png" width="260" alt="设备列表"></td>
+    </tr>
+    <tr>
+      <td align="center"><strong>预约详情</strong></td>
+      <td align="center"><strong>审批流程</strong></td>
+    </tr>
+    <tr>
+      <td align="center"><img src="screenshots/03-预约设备.png" width="260" alt="预约详情"></td>
+      <td align="center"><img src="screenshots/04-审批中心.png" width="260" alt="审批流程"></td>
+    </tr>
+  </table>
+</div>
 ---
 
 ## 📲 如何使用
