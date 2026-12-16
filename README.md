@@ -94,7 +94,7 @@
 3. 创建组织或用邀请码加入组织
 4. 开始预约设备
 
-![小程序码](screenshots/miniprogram-qr.png)
+<p align="center"><img src="screenshots/miniprogram-qr.png" width="240" alt="小程序码"></p>
 
 ---
 
